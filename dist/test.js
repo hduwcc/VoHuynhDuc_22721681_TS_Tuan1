@@ -1,0 +1,10 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+const student_1 = require("./student");
+const car_1 = require("./car");
+const Person_1 = require("./Person");
+var person1 = new Person_1.Person("Duc", 20);
+var student1 = new student_1.Student("Duc", 20, "A");
+var car1 = new car_1.Car("McLaren", "P1", 2025);
+// console.log(person1);
+car1.displayInfo();
